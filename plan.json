@@ -1,0 +1,399 @@
+{
+  "repo": "cmcleandundee/gp-patient-record-system",
+  "authorEmail": "255903466+cmcleandundee@users.noreply.github.com",
+  "deadline": "2026-12-20T03:00:00+00:00",
+  "finalSha": "df918153a28548138fdad3051b94c46b3a2a6f0e",
+  "finalTree": "7e2cee00c55882a001d6fb1bd29a32aa56d3718a",
+  "commits": [
+    {
+      "index": 0,
+      "sha": "da71979bd94bd024db12212a4311c81f4774a42b",
+      "due": "2026-12-14T17:42:08Z",
+      "subject": "start project"
+    },
+    {
+      "index": 1,
+      "sha": "553dec2ac1faf20a97c6badc3f1ca205d1260807",
+      "due": "2026-12-14T17:50:42Z",
+      "subject": "header + fictional data label"
+    },
+    {
+      "index": 2,
+      "sha": "bcdac2ec160db5b275330a4cb3e6777061fabdbf",
+      "due": "2026-12-14T18:09:09Z",
+      "subject": "nav"
+    },
+    {
+      "index": 3,
+      "sha": "121cb49f44139f7775e1574bc9285f10f08a0bec",
+      "due": "2026-12-14T18:33:25Z",
+      "subject": "register heading and summary"
+    },
+    {
+      "index": 4,
+      "sha": "51bf2b801d80915f695a7a3eccf984821c0b387b",
+      "due": "2026-12-14T18:46:07Z",
+      "subject": "patient table html"
+    },
+    {
+      "index": 5,
+      "sha": "3414409a9a292a88c136c6647efb8916445880c3",
+      "due": "2026-12-14T19:49:49Z",
+      "subject": "base css"
+    },
+    {
+      "index": 6,
+      "sha": "23ecfa9ad6b42d3a7dd90b0bec8246eccfbd134e",
+      "due": "2026-12-14T20:15:44Z",
+      "subject": "header and nav styles"
+    },
+    {
+      "index": 7,
+      "sha": "1a8ab33c322160ccd9c9b992858cfc246a72834d",
+      "due": "2026-12-14T20:31:20Z",
+      "subject": "heading + filter styles"
+    },
+    {
+      "index": 8,
+      "sha": "b8d006ec5feff15945fa67e2ec4a988cbed1026c",
+      "due": "2026-12-15T18:06:07Z",
+      "subject": "row + card templates"
+    },
+    {
+      "index": 9,
+      "sha": "1675336b977692a51b4a01732da0f13b51f95386",
+      "due": "2026-12-15T18:36:00Z",
+      "subject": "table css"
+    },
+    {
+      "index": 10,
+      "sha": "ca08ac84ef179735a68f349b98ade822b9467309",
+      "due": "2026-12-15T19:29:15Z",
+      "subject": "badge card and notice styles"
+    },
+    {
+      "index": 11,
+      "sha": "58d481aaaeaa40c3663cd191d962ceb5f2e6a176",
+      "due": "2026-12-15T20:45:05Z",
+      "subject": "register blurb"
+    },
+    {
+      "index": 12,
+      "sha": "acdbdd91eace34533c090459964c28ac78fc4d9d",
+      "due": "2026-12-16T17:35:33Z",
+      "subject": "Merge branch 'feature/patient-data'"
+    },
+    {
+      "index": 13,
+      "sha": "136d0236706bfcc220a22bf9ec062c4e7042af9d",
+      "due": "2026-12-16T18:21:05Z",
+      "subject": "form layout css"
+    },
+    {
+      "index": 14,
+      "sha": "c0bf042848b0cc19cc9e05522f94b218e6a439cb",
+      "due": "2026-12-17T18:05:52Z",
+      "subject": "dialog styles"
+    },
+    {
+      "index": 15,
+      "sha": "a8b9d2794cfa1929f38b327fdd37f0f7da3b8bc6",
+      "due": "2026-12-17T18:10:30Z",
+      "subject": "Merge branch 'feature/add-patient-form'"
+    },
+    {
+      "index": 16,
+      "sha": "2c877687be13fa7bb56e00f0b36a4a6180286c49",
+      "due": "2026-12-17T18:23:20Z",
+      "subject": "details dialog"
+    },
+    {
+      "index": 17,
+      "sha": "ec457a0e68a9f55c2bcc086be46650942f1248ca",
+      "due": "2026-12-17T18:46:40Z",
+      "subject": "open details"
+    },
+    {
+      "index": 18,
+      "sha": "40f911e1daa8ad183ae38f012d50abd110f90724",
+      "due": "2026-12-17T18:54:03Z",
+      "subject": "text details instead of html"
+    },
+    {
+      "index": 19,
+      "sha": "d2062c380d1aaa639d41e90ea50d910de845ab85",
+      "due": "2026-12-17T19:35:08Z",
+      "subject": "nav current state"
+    },
+    {
+      "index": 20,
+      "sha": "aa05c74f2b389650ea8ffbd555a33b9a0e2ecca1",
+      "due": "2026-12-17T19:51:59Z",
+      "subject": "edit prefill"
+    },
+    {
+      "index": 21,
+      "sha": "1fc9be416da8a4a4759719c8875d3020ae3b0a7d",
+      "due": "2026-12-17T19:56:03Z",
+      "subject": "fix duplicate on edit"
+    },
+    {
+      "index": 22,
+      "sha": "3f60de1035ee3b4b3718b41ff6987088671d8f8f",
+      "due": "2026-12-17T20:40:57Z",
+      "subject": "delete confirm dialog"
+    },
+    {
+      "index": 23,
+      "sha": "77f830af32e7852e828823de23522280360afffb",
+      "due": "2026-12-17T21:03:30Z",
+      "subject": "delete confirmation message"
+    },
+    {
+      "index": 24,
+      "sha": "84ce08d67a7f792bc76f61f41a05b366ab452d67",
+      "due": "2026-12-17T21:10:12Z",
+      "subject": "cancel delete goes back to details"
+    },
+    {
+      "index": 25,
+      "sha": "5e48e3782eedb41e0002cfc88b9b38471b883af9",
+      "due": "2026-12-17T21:39:57Z",
+      "subject": "discard changes warning"
+    },
+    {
+      "index": 26,
+      "sha": "b263fec10ef1b2af976674d8f5dd056e2ad22443",
+      "due": "2026-12-17T22:06:51Z",
+      "subject": "clear status on view change"
+    },
+    {
+      "index": 27,
+      "sha": "dfeb92aa1bf23f6de8353da9527f44f200dd8894",
+      "due": "2026-12-18T13:35:14Z",
+      "subject": "search filter sort"
+    },
+    {
+      "index": 28,
+      "sha": "81fa91556ea91af1af7d9965aa7c5e05089e275a",
+      "due": "2026-12-18T13:40:54Z",
+      "subject": "search email and mobile too"
+    },
+    {
+      "index": 29,
+      "sha": "51be10598484c2072cc37a19c77051ae96bbe9cf",
+      "due": "2026-12-18T13:54:58Z",
+      "subject": "focus search after clear"
+    },
+    {
+      "index": 30,
+      "sha": "32f51e335d37519dd028648cdae9ce5b559c72b0",
+      "due": "2026-12-18T14:26:37Z",
+      "subject": "fix age sort direction"
+    },
+    {
+      "index": 31,
+      "sha": "d623047ec7bbd99c4005552653d4ca4cde62214d",
+      "due": "2026-12-18T14:32:18Z",
+      "subject": "fix resut count"
+    },
+    {
+      "index": 32,
+      "sha": "db702deec6d0544429ce93ee09c058c4e24d0dc3",
+      "due": "2026-12-18T15:08:35Z",
+      "subject": "empty state actions"
+    },
+    {
+      "index": 33,
+      "sha": "5a8a083769f061b60d94594e4f94a5c77b7ac97e",
+      "due": "2026-12-18T15:32:41Z",
+      "subject": "no matches vs empty register"
+    },
+    {
+      "index": 34,
+      "sha": "2e7cccec6fd596d06055ce2b6524dc9d35379556",
+      "due": "2026-12-18T15:45:00Z",
+      "subject": "fix empty action"
+    },
+    {
+      "index": 35,
+      "sha": "2f57878654dff61a57cc6385f118bea32fdb2032",
+      "due": "2026-12-18T16:26:11Z",
+      "subject": "clear filters action"
+    },
+    {
+      "index": 36,
+      "sha": "a608c9cbd9f24284b203bcdb14df5d5bce9c22e9",
+      "due": "2026-12-18T16:49:04Z",
+      "subject": "stats averages"
+    },
+    {
+      "index": 37,
+      "sha": "7901e6e3f338fd0fb1d9efe75ff2a8de65acc833",
+      "due": "2026-12-18T16:53:37Z",
+      "subject": "distribution bar css"
+    },
+    {
+      "index": 38,
+      "sha": "66b4028c4abd1cd24381ffd28ff8b8329d482eb9",
+      "due": "2026-12-18T17:39:44Z",
+      "subject": "stats view"
+    },
+    {
+      "index": 39,
+      "sha": "06abfd034f418c1fe9af3aa1c70b9ff27227d4b8",
+      "due": "2026-12-18T17:56:11Z",
+      "subject": "stats metrics and groups"
+    },
+    {
+      "index": 40,
+      "sha": "cba8abe5c941b977f6cd899df889e54771bb9453",
+      "due": "2026-12-18T18:14:15Z",
+      "subject": "refresh stats after save/delete"
+    },
+    {
+      "index": 41,
+      "sha": "708aa5a4f58bce361bd41af5c0e1a64310830be7",
+      "due": "2026-12-18T19:59:51Z",
+      "subject": "stats on load"
+    },
+    {
+      "index": 42,
+      "sha": "c58e8ab37f0d95615b904d2efd7ded1e51020ffd",
+      "due": "2026-12-18T20:09:54Z",
+      "subject": "tablet + phone layout"
+    },
+    {
+      "index": 43,
+      "sha": "c2633b500b7d25be7568d435195ce9af0a2a99d5",
+      "due": "2026-12-18T20:40:41Z",
+      "subject": "fix id counter on edit, message when filtered"
+    },
+    {
+      "index": 44,
+      "sha": "79f0c24e3f74ff86be35ed6c041f011a0dc3800d",
+      "due": "2026-12-18T20:48:24Z",
+      "subject": "readme features/notes"
+    },
+    {
+      "index": 45,
+      "sha": "9e2bacc7cff87247f24e25fa27afade399f87f54",
+      "due": "2026-12-18T21:59:18Z",
+      "subject": "metric helper"
+    },
+    {
+      "index": 46,
+      "sha": "608911f1658f6d8f77382933eb7d63f51374cb2a",
+      "due": "2026-12-18T22:17:55Z",
+      "subject": "tidy stats helpers"
+    },
+    {
+      "index": 47,
+      "sha": "1be54879d2a3522561fc08b7f0b8e633fd7e0c60",
+      "due": "2026-12-19T13:27:28Z",
+      "subject": "Merge branch 'testing/final-pass'"
+    },
+    {
+      "index": 48,
+      "sha": "7cc89d02bb2e0acd1ce10b458bc08b8171827cc1",
+      "due": "2026-12-19T13:44:39Z",
+      "subject": "focus heading after view change"
+    },
+    {
+      "index": 49,
+      "sha": "20464928e5d31ace9bc50bb60031ac4dedddc677",
+      "due": "2026-12-19T13:50:03Z",
+      "subject": "single discard dialog ref"
+    },
+    {
+      "index": 50,
+      "sha": "ab2481080755c41b869da22b6970f3dae8cc1f29",
+      "due": "2026-12-19T14:06:00Z",
+      "subject": "start test log"
+    },
+    {
+      "index": 51,
+      "sha": "9868c91c6b5e6508d6cf7831cbc5933a42761d85",
+      "due": "2026-12-19T14:31:00Z",
+      "subject": "storage dialog layout tests"
+    },
+    {
+      "index": 52,
+      "sha": "c285d166ae8443352eb3ce25dbabe070e1591c6c",
+      "due": "2026-12-19T14:52:00Z",
+      "subject": "manual checklist"
+    },
+    {
+      "index": 53,
+      "sha": "056f3c52821117a54b9ef63f0b16f22e16e0f7ab",
+      "due": "2026-12-19T15:19:00Z",
+      "subject": "readme testing notes"
+    },
+    {
+      "index": 54,
+      "sha": "409dc7cce70dd21dd52ae5b05bfa66e2d570a58a",
+      "due": "2026-12-19T15:43:00Z",
+      "subject": "test log entries"
+    },
+    {
+      "index": 55,
+      "sha": "be425624e217871523e795d56a83a2188eb9839a",
+      "due": "2026-12-19T16:04:00Z",
+      "subject": "valadation evidence"
+    },
+    {
+      "index": 56,
+      "sha": "ce2d12867ff1ae8e82764a0add2eb4749795dd5b",
+      "due": "2026-12-19T16:29:00Z",
+      "subject": "pass date into calculateAge"
+    },
+    {
+      "index": 57,
+      "sha": "a4469567a90c118678cd6c709788938fc692117f",
+      "due": "2026-12-19T16:51:00Z",
+      "subject": "reorder app.js"
+    },
+    {
+      "index": 58,
+      "sha": "c32fd11c9af9802344d8ef45206c189407542e86",
+      "due": "2026-12-19T17:12:00Z",
+      "subject": "final markup + data tidy"
+    },
+    {
+      "index": 59,
+      "sha": "b179b8d345df86e7889af625c40e1f0e962124a4",
+      "due": "2026-12-19T17:34:00Z",
+      "subject": "update test count"
+    },
+    {
+      "index": 60,
+      "sha": "441941c066f9f17e85146973eefbbe293016fbf2",
+      "due": "2026-12-19T17:58:00Z",
+      "subject": "readme author"
+    },
+    {
+      "index": 61,
+      "sha": "c095352f8e262c5a9a4fdaf16e0f3f3580cecec3",
+      "due": "2026-12-19T18:24:00Z",
+      "subject": "new screenshot"
+    },
+    {
+      "index": 62,
+      "sha": "0cb4ac21065f601540d06262c9c6d3106ae76810",
+      "due": "2026-12-19T18:56:00Z",
+      "subject": "final browser note"
+    },
+    {
+      "index": 63,
+      "sha": "5a52a946ef887f6997438d3d53d2a9a28f47f063",
+      "due": "2026-12-19T19:23:00Z",
+      "subject": "point readme at evidence"
+    },
+    {
+      "index": 64,
+      "sha": "df918153a28548138fdad3051b94c46b3a2a6f0e",
+      "due": "2026-12-19T19:51:00Z",
+      "subject": "tidy valadation note"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: seal
+
+on:
+  schedule:
+    - cron: '45 3 * * 0'
+    - cron: '0 10 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Final verification
+        env:
+          GH_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
+          FINAL: 'true'
+        run: node runner/verify.mjs
+      - name: Record the report
+        if: always()
+        run: |
+          { echo "# Final audit"; echo; echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; echo; cat state/last-verify.json 2>/dev/null || echo "no report"; } > audit.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: final-audit
+          path: audit.md
+      - name: Open the result issue
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('audit.md', 'utf8');
+            await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title: process.env.JOB_STATUS === 'success' ? 'Final audit passed' : 'Final audit failed', body, labels: ['seal'] });
+        env:
+          JOB_STATUS: ${{ job.status }}
